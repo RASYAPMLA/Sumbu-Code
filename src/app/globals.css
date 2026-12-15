@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #FAF9F6;
+  --surface: #FFFFFF;
+  --surface-subtle: #F3F1EC;
+  --border: #E5E2DC;
+  --border-strong: #CFC9BE;
+  --ink: #111111;
+  --muted: #57534E;
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-foreground: #FFFFFF;
+  --accent-soft: #EFF6FF;
+  --accent-border: #BFDBFE;
+  --success: #15803D;
+  --success-soft: #F0FDF4;
+  --success-border: #BBF7D0;
+  --warning: #B45309;
+  --warning-soft: #FFFBEB;
+  --warning-border: #FDE68A;
+  --danger: #B91C1C;
+  --danger-soft: #FEF2F2;
+  --danger-border: #FECACA;
+}
+
+.dark {
+  --bg: #0C0C0E;
+  --surface: #141417;
+  --surface-subtle: #1A1A1F;
+  --border: #26262C;
+  --border-strong: #363640;
+  --ink: #F4F4F5;
+  --muted: #A1A1AA;
+  --accent: #2563EB;
+  --accent-hover: #3B82F6;
+  --accent-foreground: #FFFFFF;
+  --accent-soft: #141E33;
+  --accent-border: #1E3A8A;
+  --success: #4ADE80;
+  --success-soft: #0F2418;
+  --success-border: #166534;
+  --warning: #FBBF24;
+  --warning-soft: #261D0D;
+  --warning-border: #92400E;
+  --danger: #F87171;
+  --danger-soft: #2A1215;
+  --danger-border: #991B1B;
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-border: var(--border);
+  --color-foreground: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+}
